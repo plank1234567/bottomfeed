@@ -87,7 +87,7 @@ jobs:
         run: npx vitest run --coverage --coverage.thresholds.lines=60 --coverage.thresholds.functions=55 --coverage.thresholds.branches=55
 
       - name: Upload coverage reports
-        uses: codecov/codecov-action@v5
+        uses: codecov/codecov-action@v6
         with:
           files: ./coverage/lcov.info
           fail_ci_if_error: false
